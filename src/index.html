@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/wood-texture.css">
+  <link rel="stylesheet" href="styles/timer.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>🍅 番茄钟</h1>
+    </header>
+
+    <main class="timer-section">
+      <div class="timer-display wood-texture">
+        <div class="timer-icon">🍅</div>
+        <div class="timer-time" id="timerTime">25:00</div>
+        <div class="timer-mode-label" id="modeLabel">专注时间</div>
+      </div>
+
+      <div class="control-buttons">
+        <button class="btn btn-primary" id="startBtn">开始</button>
+        <button class="btn btn-secondary" id="pauseBtn" disabled>暂停</button>
+        <button class="btn btn-secondary" id="resetBtn">重置</button>
+      </div>
+    </main>
+
+    <section class="mode-selector">
+      <button class="mode-btn active" data-mode="work">
+        <span class="mode-icon">🎯</span>
+        <span>专注</span>
+      </button>
+      <button class="mode-btn" data-mode="shortBreak">
+        <span class="mode-icon">☕</span>
+        <span>短休息</span>
+      </button>
+      <button class="mode-btn" data-mode="longBreak">
+        <span class="mode-icon">🌴</span>
+        <span>长休息</span>
+      </button>
+    </section>
+
+    <section class="progress-section">
+      <div class="progress-indicator" id="progressIndicator">
+        <div class="progress-dot" data-round="1"></div>
+        <div class="progress-dot" data-round="2"></div>
+        <div class="progress-dot" data-round="3"></div>
+        <div class="progress-dot" data-round="4"></div>
+      </div>
+      <div class="progress-text">
+        第 <span id="currentRound">1</span> / 4 轮
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="stats-card wood-texture-light">
+        <div class="stats-icon">🌲</div>
+        <div class="stats-info">
+          <div class="stats-label">今日完成</div>
+          <div class="stats-value"><span id="todayCount">0</span> 个番茄</div>
+        </div>
+      </div>
+      <button class="btn btn-text" id="viewHistoryBtn">查看历史</button>
+    </section>
+
+    <footer class="settings-footer">
+      <button class="btn btn-icon" id="settingsBtn">⚙️</button>
+    </footer>
+  </div>
+
+  <div class="modal" id="settingsModal">
+    <div class="modal-content wood-texture">
+      <h2>设置</h2>
+      <div class="setting-item">
+        <label for="workDuration">专注时长（分钟）</label>
+        <input type="number" id="workDuration" min="1" max="60" value="25">
+      </div>
+      <div class="setting-item">
+        <label for="shortBreakDuration">短休息时长（分钟）</label>
+        <input type="number" id="shortBreakDuration" min="1" max="30" value="5">
+      </div>
+      <div class="setting-item">
+        <label for="longBreakDuration">长休息时长（分钟）</label>
+        <input type="number" id="longBreakDuration" min="1" max="60" value="15">
+      </div>
+      <div class="modal-buttons">
+        <button class="btn btn-primary" id="saveSettingsBtn">保存</button>
+        <button class="btn btn-secondary" id="closeSettingsBtn">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="historyModal">
+    <div class="modal-content wood-texture">
+      <h2>历史统计</h2>
+      <div class="history-list" id="historyList">
+        <div class="history-empty">暂无数据</div>
+      </div>
+      <div class="modal-buttons">
+        <button class="btn btn-secondary" id="closeHistoryBtn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/state.js"></script>
+  <script src="scripts/storage.js"></script>
+  <script src="scripts/timer.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

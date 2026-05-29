@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd E:\\\\ccp1\\\\node_modules\\\\electron; $env:ELECTRON_MIRROR = \"https://npmmirror.com/mirrors/electron/\"; node install.js)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(npm run *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(winget install *)",
+      "PowerShell([Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -Uri \"https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/Git-2.54.0-64-bit.exe\" -OutFile \"$env:TEMP\\\\GitInstall.exe\" -UseBasicParsing -TimeoutSec 60)",
+      "PowerShell([Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -Uri \"https://github.com/cli/cli/releases/download/v2.93.0/gh_2.93.0_windows_amd64.msi\" -OutFile \"$env:TEMP\\\\ghInstall.msi\" -UseBasicParsing -TimeoutSec 120)"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "appId": "com.pomodoro.wood",
+  "productName": "番茄钟",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "electron/**/*",
+    "src/**/*"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "src/assets/icons/icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "番茄钟"
+  },
+  "electronDownload": {
+    "cache": "C:\\Users\\64658\\.electron-cache",
+    "mirror": "https://npmmirror.com/mirrors/electron/"
+  }
+}

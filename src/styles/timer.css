@@ -1,0 +1,52 @@
+.timer-display {
+  transition: transform 0.3s ease;
+}
+
+.timer-display.running {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.timer-display.paused {
+  transform: scale(0.98);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+.timer-display .timer-time {
+  transition: color 0.3s ease;
+}
+
+.timer-display.work .timer-time {
+  color: var(--tomato);
+}
+
+.timer-display.break .timer-time {
+  color: #66BB6A;
+}
+
+.control-buttons .btn {
+  transition: all 0.2s ease, opacity 0.2s ease;
+}
+
+.mode-btn {
+  transition: all 0.2s ease;
+}
+
+.progress-dot {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stats-card {
+  transition: transform 0.2s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-2px);
+}

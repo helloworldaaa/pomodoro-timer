@@ -1,0 +1,44 @@
+.wood-texture {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 3px,
+      rgba(139, 90, 43, 0.05) 3px,
+      rgba(139, 90, 43, 0.05) 6px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 30px,
+      rgba(139, 90, 43, 0.03) 30px,
+      rgba(139, 90, 43, 0.03) 32px
+    ),
+    linear-gradient(
+      135deg,
+      #8D6E63 0%,
+      #A1887F 25%,
+      #8D6E63 50%,
+      #A1887F 75%,
+      #8D6E63 100%
+    );
+  background-color: #8D6E63;
+}
+
+.wood-texture-light {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 4px,
+      rgba(139, 90, 43, 0.03) 4px,
+      rgba(139, 90, 43, 0.03) 8px
+    ),
+    linear-gradient(
+      135deg,
+      #D7CCC8 0%,
+      #EFEBE9 50%,
+      #D7CCC8 100%
+    );
+  background-color: #EFEBE9;
+}
